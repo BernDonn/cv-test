@@ -132,7 +132,7 @@ const CONTACT = {
   naam: "Bernard E.M.A. Donners",
   adres: "Laan der Hesperiden 128, 1076 DX Amsterdam",
   email: "bernarddonners@me.com",
-  telefoon: "+31 6 18569839",
+  telefoon: "Op aanvraag",
   website: "",
   linkedin: "",
 };
